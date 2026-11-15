@@ -8,7 +8,6 @@
 
 <p align="justify">
   
-  <img src="./img/cl.png" align="right" width="200px" style="margin-left: 20px; border-radius: 15px;">
   
   <h3>Olá! Eu sou o Cauã </h3><br><br>
 

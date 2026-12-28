@@ -9,14 +9,14 @@
 <p align="justify">
   
   
-  <h3>Olá! Eu sou o Cauã </h3><br><br>
+<h3>Hi, I'm Cau </h3>
 
-  Atualmente, estou focando meus estudos em desenvolvimento web, com grande interesse em tecnologias front-end e experiência do usuário (UX). Em paralelo à minha trajetória acadêmica, atuo como designer, o que me permite criar interfaces intuitivas e visualmente atraentes.
+I'm a developer passionate about building digital products that combine technology, design, and usability. I enjoy understanding how things work and turning ideas into functional, well-designed solutions.
 
-<br>
+My main interests are **Full Stack Development and UX/UI Design**, with experience in building responsive web interfaces, developing applications, and working with databases and backend technologies. I value clean code, thoughtful design, and intuitive user experiences.
 
-  Gosto de desenvolver projetos pessoais que combinam design, usabilidade e práticas modernas da web. Na reta final da minha graduação em Sistemas para Internet, sigo aprimorando minhas habilidades e explorando novas formas de entregar experiências digitais marcantes.
-</p>
+Currently, I work as a **Web Designer at Instar Tecnologia**, creating and maintaining web interfaces for institutional platforms. I'm also pursuing a degree in Internet Systems at IFSP, constantly exploring new technologies and improving my development skills.
+pment and UX/UI design to create functional, user-centered solutions. Currently working as a Web Designer at Instar Tecnologia.
 
 <br clear="right">
 
@@ -24,7 +24,7 @@
 
 <p align="left">
 
-<h3>Tecnologias</h3>
+<h3>Stacks</h3>
 
 </p>
 
